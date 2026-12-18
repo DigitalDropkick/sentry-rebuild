@@ -1,0 +1,13 @@
+[Unit]
+Description=Site - Alert Listener
+After=network.target AgentDVR.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/bmess-ii/clawd/scripts/alert_listener.py
+Restart=always
+RestartSec=5
+User=bmess-ii
+
+[Install]
+WantedBy=multi-user.target

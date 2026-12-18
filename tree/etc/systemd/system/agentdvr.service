@@ -1,0 +1,17 @@
+[Unit]
+Description=Agent DVR - Sentry NVR
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bmess-ii
+WorkingDirectory=/home/bmess-ii/agentdvr
+ExecStart=/home/bmess-ii/agentdvr/Agent
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:/var/log/agentdvr.log
+StandardError=append:/var/log/agentdvr.log
+
+[Install]
+WantedBy=multi-user.target

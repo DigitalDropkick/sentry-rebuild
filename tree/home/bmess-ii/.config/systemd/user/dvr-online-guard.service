@@ -1,0 +1,13 @@
+[Unit]
+Description=Sentry DVR online/recording guard
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=XDG_SESSION_TYPE=x11
+Environment=XAUTHORITY=REBUILD_ENV_28_END
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+ExecStart=/bin/bash /home/bmess-ii/clawd/scripts/dvr_online_guard.sh --tick
+Nice=10

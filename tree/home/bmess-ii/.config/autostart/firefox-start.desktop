@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sentry Agent DVR Live
+Comment=Open maximized Firefox on Agent DVR and prove cameras are recording
+Exec=/bin/bash /home/bmess-ii/clawd/scripts/dvr_online_guard.sh --boot
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=8
+Hidden=false
+Terminal=false

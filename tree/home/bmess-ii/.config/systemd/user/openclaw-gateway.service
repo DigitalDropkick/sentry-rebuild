@@ -1,0 +1,31 @@
+[Unit]
+Description=OpenClaw Gateway
+
+After=network-online.target
+Wants=network-online.target
+StartLimitBurst=10
+StartLimitIntervalSec=300
+[Service]
+ExecStart=/usr/bin/node /home/bmess-ii/.npm-global/lib/node_modules/openclaw/dist/index.js gateway --port 18789
+Environment=HOME=/home/bmess-ii
+Environment=TMPDIR=/tmp
+Environment=PATH=/usr/bin:/home/bmess-ii/.npm-global/bin:/usr/local/bin:/bin:/home/bmess-ii/.local/bin:/home/bmess-ii/bin:/home/bmess-ii/.nix-profile/bin
+Environment=NODE_OPTIONS=
+Environment=OPENCLAW_GATEWAY_PORT=18789
+Environment=OPENCLAW_SYSTEMD_UNIT=openclaw-gateway.service
+Environment="OPENCLAW_WINDOWS_TASK_NAME=OpenClaw Gateway"
+Environment=OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER=1
+Environment=OPENCLAW_SERVICE_MARKER=openclaw
+Environment=OPENCLAW_SERVICE_KIND=gateway
+
+Restart=always
+RestartSec=5
+RestartPreventExitStatus=78
+TimeoutStopSec=330
+TimeoutStartSec=30
+SuccessExitStatus=0 143
+OOMPolicy=continue
+KillMode=mixed
+[Install]
+
+WantedBy=default.target

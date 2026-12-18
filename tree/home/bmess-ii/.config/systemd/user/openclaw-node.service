@@ -1,0 +1,31 @@
+[Unit]
+Description=OpenClaw Node Host
+After=network-online.target
+Wants=network-online.target
+StartLimitBurst=5
+StartLimitIntervalSec=60
+
+[Service]
+ExecStart=/usr/bin/node /home/bmess-ii/.npm-global/lib/node_modules/openclaw/dist/index.js node run --host 127.0.0.1 --port 18789 --no-tls --display-name bmess2
+Restart=always
+RestartSec=5
+RestartPreventExitStatus=78
+TimeoutStopSec=330
+TimeoutStartSec=30
+SuccessExitStatus=0 143
+OOMPolicy=continue
+KillMode=mixed
+Environment=HOME=/home/bmess-ii
+Environment=TMPDIR=/tmp
+Environment=PATH=/usr/bin:/usr/local/bin:/bin:/home/bmess-ii/.local/bin:/home/bmess-ii/.npm-global/bin:/home/bmess-ii/bin:/home/bmess-ii/.nix-profile/bin
+Environment=OPENCLAW_LAUNCHD_LABEL=ai.openclaw.node
+Environment=OPENCLAW_SYSTEMD_UNIT=openclaw-node
+Environment="OPENCLAW_WINDOWS_TASK_NAME=OpenClaw Node"
+Environment=OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER=1
+Environment=OPENCLAW_TASK_SCRIPT_NAME=node.cmd
+Environment=OPENCLAW_LOG_PREFIX=node
+Environment=OPENCLAW_SERVICE_MARKER=openclaw
+Environment=OPENCLAW_SERVICE_KIND=node
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=BMESS Tamper Alert Listener (Agent DVR -> Telegram)
+After=network.target
+
+[Service]
+Type=simple
+User=bmess-ii
+Environment="BMESS_BOT_TOKEN=REBUILD_ENV_26_END"
+Environment="BMESS_CHAT_ID=REBUILD_ENV_27_END"
+Environment="BMESS_CAM_NAMES=REBUILD_CAM_NAMES_END"
+ExecStart=/usr/bin/python3 /home/bmess-ii/.openclaw/workspace/scripts/tamper_alert.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

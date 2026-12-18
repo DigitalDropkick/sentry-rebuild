@@ -1,0 +1,106 @@
+{
+  "REBUILD_ADDRESS_14_END": [
+    "home/bmess-ii/clawd/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_15_END": [
+    "home/bmess-ii/clawd/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_16_END": [
+    "home/bmess-ii/clawd/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_17_END": [
+    "home/bmess-ii/clawd/scripts/morning_check.sh:46"
+  ],
+  "REBUILD_ADDRESS_9_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh:15",
+    "home/bmess-ii/clawd/scripts/after_hours_start.sh:15",
+    "home/bmess-ii/clawd/scripts/hc_health.sh:31",
+    "home/bmess-ii/clawd/scripts/hc_health.sh:36",
+    "home/bmess-ii/clawd/scripts/boot_notify.sh:35",
+    "home/bmess-ii/clawd/scripts/track_data.sh:14"
+  ],
+  "REBUILD_BMESS_CHAT_ID_6_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/agentdvr_watchdog_wrapper.sh:3",
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_watchdog.sh:8",
+    "home/bmess-ii/clawd/scripts/location_reminder.sh:8",
+    "home/bmess-ii/clawd/scripts/network_watch.sh:13",
+    "home/bmess-ii/clawd/scripts/after_hours_watchdog.sh:8",
+    "home/bmess-ii/clawd/scripts/net_heal.sh:14",
+    "home/bmess-ii/clawd/scripts/camera_angle_check.py:22",
+    "home/bmess-ii/clawd/scripts/boot_notify.sh:7",
+    "home/bmess-ii/clawd/scripts/keepalive.sh:7",
+    "home/bmess-ii/clawd/scripts/track_data.sh:88"
+  ],
+  "REBUILD_CAM_NAMES_END": [
+    "etc/systemd/system/bmess-tamper-alert.service:10"
+  ],
+  "REBUILD_ENV_26_END": [
+    "etc/systemd/system/bmess-tamper-alert.service:8"
+  ],
+  "REBUILD_ENV_27_END": [
+    "etc/systemd/system/bmess-tamper-alert.service:9"
+  ],
+  "REBUILD_ENV_28_END": [
+    "home/bmess-ii/.config/systemd/user/dvr-online-guard.service:10"
+  ],
+  "REBUILD_HC_URL_22_END": [
+    "home/bmess-ii/clawd/scripts/hc_health.sh:6"
+  ],
+  "REBUILD_OPENCLAW_TOKEN_3_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/alert_listener.py:67",
+    "home/bmess-ii/clawd/scripts/alert_listener.py:67"
+  ],
+  "REBUILD_OPERATOR_DM_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/dvr_online_guard.sh:24",
+    "home/bmess-ii/clawd/scripts/dvr_online_guard.sh:24"
+  ],
+  "REBUILD_SITE_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_watchdog.sh:4",
+    "home/bmess-ii/.openclaw/workspace/scripts/dvr_online_guard.sh:14",
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh:7",
+    "home/bmess-ii/clawd/scripts/after_hours_watchdog.sh:4",
+    "home/bmess-ii/clawd/scripts/dvr_online_guard.sh:14",
+    "home/bmess-ii/clawd/scripts/after_hours_start.sh:7"
+  ],
+  "REBUILD_TELEGRAM_CHAT_11_END": [
+    "home/bmess-ii/clawd/scripts/location_reminder.sh:7",
+    "home/bmess-ii/clawd/scripts/morning_check.sh:6",
+    "home/bmess-ii/clawd/scripts/flag_clip.sh:5",
+    "home/bmess-ii/clawd/scripts/disk_check.sh:11",
+    "home/bmess-ii/clawd/scripts/camera_watchdog.py:21"
+  ],
+  "REBUILD_TELEGRAM_CHAT_ID_2_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/alert_listener.py:63",
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_watchdog.sh:7",
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh:9",
+    "home/bmess-ii/clawd/scripts/alert_listener.py:63",
+    "home/bmess-ii/clawd/scripts/after_hours_watchdog.sh:7",
+    "home/bmess-ii/clawd/scripts/camera_angle_check.py:23",
+    "home/bmess-ii/clawd/scripts/after_hours_start.sh:9"
+  ],
+  "REBUILD_TELEGRAM_TOKEN_10_END": [
+    "home/bmess-ii/clawd/scripts/location_reminder.sh:6",
+    "home/bmess-ii/clawd/scripts/network_watch.sh:12",
+    "home/bmess-ii/clawd/scripts/morning_check.sh:5",
+    "home/bmess-ii/clawd/scripts/net_heal.sh:13",
+    "home/bmess-ii/clawd/scripts/flag_clip.sh:4",
+    "home/bmess-ii/clawd/scripts/boot_notify.sh:6",
+    "home/bmess-ii/clawd/scripts/keepalive.sh:6",
+    "home/bmess-ii/clawd/scripts/disk_check.sh:10",
+    "home/bmess-ii/clawd/scripts/camera_watchdog.py:20",
+    "home/bmess-ii/clawd/scripts/track_data.sh:86"
+  ],
+  "REBUILD_TELEGRAM_TOKEN_1_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/alert_listener.py:62",
+    "home/bmess-ii/.openclaw/workspace/scripts/agentdvr_watchdog_wrapper.sh:2",
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh:8",
+    "home/bmess-ii/clawd/scripts/alert_listener.py:62",
+    "home/bmess-ii/clawd/scripts/after_hours_start.sh:8"
+  ],
+  "REBUILD_X750V_PW_23_END": [
+    "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh:16",
+    "home/bmess-ii/clawd/scripts/after_hours_start.sh:16",
+    "home/bmess-ii/clawd/scripts/hc_health.sh:26",
+    "home/bmess-ii/clawd/scripts/track_data.sh:9"
+  ]
+}

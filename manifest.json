@@ -1,0 +1,202 @@
+{
+  "etc/systemd/system/agentdvr.service": {
+    "executable": false,
+    "sha256": "a6d2b3044a7d5a6a99ed6523b20cfce233ae2e9f7df7a84195f3d45c5bc969a3"
+  },
+  "etc/systemd/system/bmess-alert-listener.service": {
+    "executable": false,
+    "sha256": "b46df74e1d55a24c5a73705f2979256bbca0e84a1086bd271f1203d3fc367cae"
+  },
+  "etc/systemd/system/bmess-tamper-alert.service": {
+    "executable": false,
+    "sha256": "eb77b541be1463be9bed50c8e613474a412f06417cdf9cd48e55f6658d7734f1"
+  },
+  "etc/systemd/system/cam-proxy.service": {
+    "executable": false,
+    "sha256": "72e6f55246de59db17e3106a9fefd4b04952929b18c0540e7d1d6bf9d5e8d1f8"
+  },
+  "home/bmess-ii/.config/autostart/firefox-start.desktop": {
+    "executable": false,
+    "sha256": "f91bd89b93ed6cd7c3f69d1e06a4a452550a3d08c502ef1f46772f843c0ecca9"
+  },
+  "home/bmess-ii/.config/systemd/user/dvr-online-guard.service": {
+    "executable": false,
+    "sha256": "357cd876b6a02bcf495b8b9102fdfff9a313b4f18a0e1ad0c1eaf96c0f68e95e"
+  },
+  "home/bmess-ii/.config/systemd/user/dvr-online-guard.timer": {
+    "executable": false,
+    "sha256": "8cd60c465028845805afadcb0ba8661158837bc7c6f5c5628826ebf76bbe4c89"
+  },
+  "home/bmess-ii/.config/systemd/user/openclaw-gateway.service": {
+    "executable": false,
+    "sha256": "ae408f7faa0af48f51811d2a6c19a1643535510ba2b302c8902aea390a89574b"
+  },
+  "home/bmess-ii/.config/systemd/user/openclaw-gateway.service.d/10-stop.conf": {
+    "executable": false,
+    "sha256": "e1f6b36ebd4191dbc6f8e7922cf9a4929a2c795edeefa612c633bb6e819393c6"
+  },
+  "home/bmess-ii/.config/systemd/user/openclaw-gateway.service.d/override.conf": {
+    "executable": false,
+    "sha256": "7821930b8c8eac87b7e31148a5bda5773b26b5d7d308e0471a9e354ea6c36c46"
+  },
+  "home/bmess-ii/.config/systemd/user/openclaw-node.service": {
+    "executable": false,
+    "sha256": "82b28fb342e65c78a80e51f5a35df8d88265dc998e6d9907310cd503c8743874"
+  },
+  "home/bmess-ii/.config/systemd/user/openclaw-node.service.d/desktop-session.conf": {
+    "executable": false,
+    "sha256": "4f09454d27f97fbc70cc438b22c93c06df99868e3d952cc52c4b1a14ff58983f"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/after_hours_start.sh": {
+    "executable": true,
+    "sha256": "02554a98b53c09c7e0bc6c69f44d1d99ecab546316217ddc6d3ac4d3cdc193ad"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/after_hours_watchdog.sh": {
+    "executable": true,
+    "sha256": "6375cbc0607ebcd0d2b30c1bd19c0819378e57c668a091e58bb9790fca5ae3bf"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/agentdvr_watchdog.sh": {
+    "executable": true,
+    "sha256": "9ed982b2868dad547933e8fa2b3534d25553ce8e3746cc961477bada640beee2"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/agentdvr_watchdog_wrapper.sh": {
+    "executable": true,
+    "sha256": "d8147410e18f0aa4ae38766e2e9da46549f612216cb5a9ad0773c2f9ae8829dd"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/alert_listener.py": {
+    "executable": false,
+    "sha256": "17b307f2a25de78232df45647e1d758932731fb5e5e6a0108cc9705a793c27e5"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/dvr_online_guard.sh": {
+    "executable": true,
+    "sha256": "9d48ac77b5296996b06f232e1c97acb58f5e632f2f380581f585ca863dd5173e"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/footage_retention.sh": {
+    "executable": true,
+    "sha256": "396ca00ff8d4ac0bfc6f79725062b97f40784b9d268b5c6f4a8438c29e700b4c"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/sentry_vision_auth.py": {
+    "executable": false,
+    "sha256": "fbd428bddd98f2e71ef44ab1109b84b033fae5971265477303d0e654d5986c23"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/snap.sh": {
+    "executable": true,
+    "sha256": "e236a225824530b2fa6bf60013d9455be2ccf2c0a7461346006d38a72eefe1c7"
+  },
+  "home/bmess-ii/.openclaw/workspace/scripts/tamper_alert.py": {
+    "executable": true,
+    "sha256": "9c7dc807a9cc500577a48fb308b3d504f8110833a62d6c68b35c200694a3bc3d"
+  },
+  "home/bmess-ii/clawd/cam-proxy.py": {
+    "executable": false,
+    "sha256": "604f64913bddd7140517285c4dcab542e824e36cc890d16f2db734fdcf6b42f9"
+  },
+  "home/bmess-ii/clawd/scripts/after_hours_start.sh": {
+    "executable": true,
+    "sha256": "02554a98b53c09c7e0bc6c69f44d1d99ecab546316217ddc6d3ac4d3cdc193ad"
+  },
+  "home/bmess-ii/clawd/scripts/after_hours_watchdog.sh": {
+    "executable": true,
+    "sha256": "6375cbc0607ebcd0d2b30c1bd19c0819378e57c668a091e58bb9790fca5ae3bf"
+  },
+  "home/bmess-ii/clawd/scripts/alert_listener.py": {
+    "executable": false,
+    "sha256": "17b307f2a25de78232df45647e1d758932731fb5e5e6a0108cc9705a793c27e5"
+  },
+  "home/bmess-ii/clawd/scripts/boot_notify.sh": {
+    "executable": true,
+    "sha256": "c31d3ad3164dd1b45c77e18da8b0a203d2d3eaaf1f05d287bbc405ce190f3f14"
+  },
+  "home/bmess-ii/clawd/scripts/camera_angle_check.py": {
+    "executable": true,
+    "sha256": "4f7c69676d55d5f1c93493fa47755ca960b856a5c7ee6fbc8f7b4c7cb1377cbc"
+  },
+  "home/bmess-ii/clawd/scripts/camera_watchdog.py": {
+    "executable": false,
+    "sha256": "38ab65c157936def750b55b75f3297731dcc2316da8e383f7f26f76740365966"
+  },
+  "home/bmess-ii/clawd/scripts/detect_mode.sh": {
+    "executable": true,
+    "sha256": "ae16c6113313a866520b7ffd5ba1649ca1bd44e7c428b9c3a0f74ba891b37146"
+  },
+  "home/bmess-ii/clawd/scripts/disk_check.sh": {
+    "executable": true,
+    "sha256": "daa9fc874df7ac045b68d3dfa471546e3f059ddd533f5003ed80c274460af4be"
+  },
+  "home/bmess-ii/clawd/scripts/dvr_online_guard.sh": {
+    "executable": true,
+    "sha256": "9d48ac77b5296996b06f232e1c97acb58f5e632f2f380581f585ca863dd5173e"
+  },
+  "home/bmess-ii/clawd/scripts/flag_clip.sh": {
+    "executable": true,
+    "sha256": "89a40b00f29b00ba855eea034f89ed3f52525ae3ba19d4fecb75f06a75e31427"
+  },
+  "home/bmess-ii/clawd/scripts/footage_retention.sh": {
+    "executable": true,
+    "sha256": "396ca00ff8d4ac0bfc6f79725062b97f40784b9d268b5c6f4a8438c29e700b4c"
+  },
+  "home/bmess-ii/clawd/scripts/hc_health.sh": {
+    "executable": true,
+    "sha256": "28f329926038c775197f55e94759b980b91a7ebdf576eea6ae0e8a17d2640968"
+  },
+  "home/bmess-ii/clawd/scripts/keepalive.sh": {
+    "executable": true,
+    "sha256": "2cb6ac2f0909f837f5ef3ea812af128b157d95104ac7b082eddff6bd5c01bafd"
+  },
+  "home/bmess-ii/clawd/scripts/location_reminder.sh": {
+    "executable": true,
+    "sha256": "6d744a61d759f734004ce7732cf443ccc83cf7259f8a9b2d802e6d5d03a9532b"
+  },
+  "home/bmess-ii/clawd/scripts/morning_check.sh": {
+    "executable": true,
+    "sha256": "3283755977cb98f5ddb009c27c80a8117e27885f90465084c59dc8577118031c"
+  },
+  "home/bmess-ii/clawd/scripts/motion_filter.py": {
+    "executable": false,
+    "sha256": "1b059a0f920e4b29328f514ce6920e6022914aa6df4e52fd61c566355a15e833"
+  },
+  "home/bmess-ii/clawd/scripts/net_heal.sh": {
+    "executable": true,
+    "sha256": "889b03c1813d1b00c811e8a8456597990d15503580b792c385a60b507e0d8a00"
+  },
+  "home/bmess-ii/clawd/scripts/network_watch.sh": {
+    "executable": true,
+    "sha256": "dc82d27365e8241193355f32ef5823aac9f3157e9aa9b242ec94b0a93428e168"
+  },
+  "home/bmess-ii/clawd/scripts/opal_check.sh": {
+    "executable": true,
+    "sha256": "637b83b497667eb90e128dc844af67c089998086e8d204ba90c12a3c2585cf26"
+  },
+  "home/bmess-ii/clawd/scripts/sale_mode.py": {
+    "executable": false,
+    "sha256": "d8f60c7eaeaa6d88f42fd547375bfc99f301d482e4f8cf449be12e0cccde680e"
+  },
+  "home/bmess-ii/clawd/scripts/sentry_monitor_snapshot.py": {
+    "executable": false,
+    "sha256": "b8317d4ef6fc9706b5d9edc78e33c36b528a7695ec6b824bea5cc22d94008942"
+  },
+  "home/bmess-ii/clawd/scripts/sentry_vision_auth.py": {
+    "executable": false,
+    "sha256": "fbd428bddd98f2e71ef44ab1109b84b033fae5971265477303d0e654d5986c23"
+  },
+  "home/bmess-ii/clawd/scripts/snap.sh": {
+    "executable": true,
+    "sha256": "e236a225824530b2fa6bf60013d9455be2ccf2c0a7461346006d38a72eefe1c7"
+  },
+  "home/bmess-ii/clawd/scripts/start_sale.sh": {
+    "executable": true,
+    "sha256": "a219195c3b47df54415abad6ff81a3ec74bb6086140151d8ba3b319a5a5c3da1"
+  },
+  "home/bmess-ii/clawd/scripts/stop_sale.sh": {
+    "executable": true,
+    "sha256": "38483997c894240ce875433968996f3dc2714c1e60122d8e2f584b1842fd9e53"
+  },
+  "home/bmess-ii/clawd/scripts/track_data.sh": {
+    "executable": true,
+    "sha256": "c7ceff08a4a0c950b2a0e6b1a78429ac85322ba06e14bd22c57c59ba0a3afce9"
+  },
+  "schedule/user.crontab": {
+    "executable": false,
+    "sha256": "664c6d061635d7a9963e8a74cf9cf72e599274955185322f644b85f8f278928d"
+  }
+}

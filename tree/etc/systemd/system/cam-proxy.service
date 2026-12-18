@@ -1,0 +1,15 @@
+[Unit]
+Description=Camera Snapshot Proxy
+After=network.target
+
+[Service]
+Type=simple
+User=bmess-ii
+WorkingDirectory=/home/bmess-ii/clawd
+ExecStart=/usr/bin/python3 /home/bmess-ii/clawd/cam-proxy.py
+Restart=always
+RestartSec=5
+Environment=CAM_PROXY_PORT=8788
+
+[Install]
+WantedBy=multi-user.target

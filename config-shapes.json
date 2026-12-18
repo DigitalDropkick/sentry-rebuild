@@ -1,0 +1,1521 @@
+{
+  "/home/bmess-ii/.openclaw/openclaw.json": {
+    "agents": {
+      "defaults": {
+        "bootstrapMaxChars": "int",
+        "bootstrapTotalMaxChars": "int",
+        "heartbeat": {
+          "activeHours": {
+            "end": "str",
+            "start": "str",
+            "timezone": "str"
+          },
+          "directPolicy": "str",
+          "every": "str",
+          "model": "str",
+          "target": "str"
+        },
+        "imageMaxDimensionPx": "int",
+        "model": {
+          "fallbacks": [],
+          "primary": "str"
+        },
+        "modelPolicy": {
+          "allow": [
+            "str"
+          ]
+        },
+        "models": {},
+        "utilityModel": "str",
+        "workspace": "str"
+      },
+      "entries": {
+        "main": {
+          "model": {
+            "fallbacks": [
+              "str"
+            ],
+            "primary": "str"
+          },
+          "modelPolicy": {
+            "allow": [
+              "str"
+            ]
+          }
+        }
+      }
+    },
+    "auth": {
+      "profiles": {}
+    },
+    "browser": {
+      "extensionRelay": {
+        "allowLegacyAuth": "bool"
+      }
+    },
+    "channels": {
+      "telegram": {
+        "allowFrom": [
+          "str"
+        ],
+        "botToken": "str",
+        "dmHistoryLimit": "int",
+        "enabled": "bool",
+        "groupAllowFrom": [
+          "str"
+        ],
+        "groupPolicy": "str",
+        "groups": {},
+        "streaming": {
+          "mode": "str"
+        }
+      }
+    },
+    "commands": {
+      "ownerAllowFrom": [
+        "str"
+      ]
+    },
+    "desktop": {
+      "host": {
+        "enabled": "bool"
+      }
+    },
+    "gateway": {
+      "auth": {
+        "mode": "str",
+        "token": "str"
+      },
+      "bind": "str",
+      "controlUi": {
+        "allowedOrigins": [
+          "str"
+        ]
+      },
+      "http": {
+        "endpoints": {
+          "chatCompletions": {
+            "enabled": "bool"
+          }
+        }
+      },
+      "mode": "str",
+      "port": "int",
+      "tailscale": {
+        "mode": "str"
+      }
+    },
+    "memory": {
+      "search": {
+        "enabled": "bool",
+        "experimental": {
+          "sessionMemory": "bool"
+        },
+        "local": {
+          "modelPath": "str"
+        },
+        "provider": "str",
+        "sources": [
+          "str"
+        ]
+      }
+    },
+    "meta": {
+      "lastTouchedVersion": "str",
+      "migrations": {
+        "modelPolicyAllowlist": "bool",
+        "utilityModelSeparation": "bool",
+        "webhookListeners": {
+          "feishu": [],
+          "nextcloud-talk": [],
+          "telegram": []
+        }
+      }
+    },
+    "models": {
+      "mode": "str",
+      "providers": {
+        "anthropic": {
+          "timeoutSeconds": "int"
+        },
+        "llama-cpp": {
+          "api": "str",
+          "baseUrl": "str",
+          "localService": {
+            "args": [
+              "str"
+            ],
+            "command": "str",
+            "healthUrl": "str",
+            "idleStopMs": "int",
+            "readyTimeoutMs": "int"
+          },
+          "models": [
+            {
+              "contextWindow": "int",
+              "cost": {
+                "cacheRead": "int",
+                "cacheWrite": "int",
+                "input": "int",
+                "output": "int"
+              },
+              "id": "str",
+              "input": [
+                "str"
+              ],
+              "maxTokens": "int",
+              "name": "str",
+              "reasoning": "bool"
+            }
+          ],
+          "timeoutSeconds": "int"
+        }
+      }
+    },
+    "plugins": {
+      "entries": {
+        "anthropic": {
+          "enabled": "bool"
+        },
+        "brave": {
+          "config": {
+            "webSearch": {
+              "apiKey": "str"
+            }
+          },
+          "enabled": "bool"
+        },
+        "browser": {
+          "enabled": "bool"
+        },
+        "cua-computer": {
+          "enabled": "bool"
+        },
+        "llama-cpp": {
+          "enabled": "bool"
+        },
+        "memory-core": {
+          "config": {
+            "dreaming": {
+              "enabled": "bool",
+              "frequency": "str",
+              "timezone": "str"
+            }
+          },
+          "enabled": "bool"
+        },
+        "xai": {
+          "enabled": "bool"
+        }
+      }
+    },
+    "session": {
+      "dmScope": "str"
+    },
+    "skills": {
+      "entries": {
+        "apple-notes": {
+          "enabled": "bool"
+        },
+        "apple-reminders": {
+          "enabled": "bool"
+        },
+        "bear-notes": {
+          "enabled": "bool"
+        },
+        "blogwatcher": {
+          "enabled": "bool"
+        },
+        "blucli": {
+          "enabled": "bool"
+        },
+        "camsnap": {
+          "enabled": "bool"
+        },
+        "clawhub": {
+          "enabled": "bool"
+        },
+        "coding-agent": {
+          "enabled": "bool"
+        },
+        "discord": {
+          "enabled": "bool"
+        },
+        "eightctl": {
+          "enabled": "bool"
+        },
+        "gemini": {
+          "enabled": "bool"
+        },
+        "gh-issues": {
+          "enabled": "bool"
+        },
+        "gifgrep": {
+          "enabled": "bool"
+        },
+        "github": {
+          "enabled": "bool"
+        },
+        "gog": {
+          "enabled": "bool"
+        },
+        "goplaces": {
+          "enabled": "bool"
+        },
+        "himalaya": {
+          "enabled": "bool"
+        },
+        "imsg": {
+          "enabled": "bool"
+        },
+        "mcporter": {
+          "enabled": "bool"
+        },
+        "model-usage": {
+          "enabled": "bool"
+        },
+        "nano-pdf": {
+          "enabled": "bool"
+        },
+        "obsidian": {
+          "enabled": "bool"
+        },
+        "openai-whisper": {
+          "enabled": "bool"
+        },
+        "openai-whisper-api": {
+          "enabled": "bool"
+        },
+        "openhue": {
+          "enabled": "bool"
+        },
+        "oracle": {
+          "enabled": "bool"
+        },
+        "ordercli": {
+          "enabled": "bool"
+        },
+        "peekaboo": {
+          "enabled": "bool"
+        },
+        "sag": {
+          "enabled": "bool"
+        },
+        "session-logs": {
+          "enabled": "bool"
+        },
+        "sherpa-onnx-tts": {
+          "enabled": "bool"
+        },
+        "slack": {
+          "enabled": "bool"
+        },
+        "songsee": {
+          "enabled": "bool"
+        },
+        "sonoscli": {
+          "enabled": "bool"
+        },
+        "spotify-player": {
+          "enabled": "bool"
+        },
+        "summarize": {
+          "enabled": "bool"
+        },
+        "things-mac": {
+          "enabled": "bool"
+        },
+        "tmux": {
+          "enabled": "bool"
+        },
+        "trello": {
+          "enabled": "bool"
+        },
+        "voice-call": {
+          "enabled": "bool"
+        },
+        "wacli": {
+          "enabled": "bool"
+        },
+        "xurl": {
+          "enabled": "bool"
+        }
+      }
+    },
+    "tools": {
+      "alsoAllow": [
+        "str"
+      ],
+      "web": {
+        "fetch": {
+          "enabled": "bool"
+        },
+        "search": {
+          "enabled": "bool",
+          "openaiCodex": {},
+          "provider": "str"
+        }
+      }
+    },
+    "wizard": {
+      "lastRunAt": "str",
+      "lastRunCommand": "str",
+      "lastRunMode": "str",
+      "lastRunVersion": "str"
+    }
+  },
+  "/home/bmess-ii/agentdvr/Media/XML/config.json": {
+    "AIModels": [],
+    "AIServers": [],
+    "APIPassword": "bool",
+    "AccessSessionTimeoutMinutes": "int",
+    "AddToDatabase": "bool",
+    "ArchiveCheckTimeStamp": "str",
+    "ArmDelay": "int",
+    "ArmProfileID": "str",
+    "Armed": "bool",
+    "AudioOutDevice": "str",
+    "AutoLockTags": "str",
+    "AutoSchedule": "bool",
+    "AutoSkip": "bool",
+    "BindInterface": "str",
+    "BlockExternalAccess": "bool",
+    "Claude": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "URL": "str",
+      "Version": "str"
+    },
+    "Cloud": {
+      "AmazonS3": "str",
+      "Box": "str",
+      "Drive": "str",
+      "DropBox": "str",
+      "Flickr": "str",
+      "GoogleNest": "str",
+      "GoogleVisionAPI": "str",
+      "NextCloudPassword": "str",
+      "NextCloudURL": "str",
+      "NextCloudUsername": "str",
+      "NextCloudValid": "str",
+      "OneDrive": "str",
+      "OneDriveBusiness": "str",
+      "OpenDrive": "str",
+      "S3": "str",
+      "S3BucketName": "str",
+      "S3Region": "str",
+      "S3SecretKey": "str",
+      "S3URL": "str",
+      "S3Valid": "str",
+      "Slack": "str",
+      "Twitter": "str",
+      "YouTube": "str"
+    },
+    "Codec": "str",
+    "CommsServer": "str",
+    "CultureCode": "str",
+    "CycleDelay": "int",
+    "DateFormat": "str",
+    "DeepSeek": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "URL": "str"
+    },
+    "DeepStackAIAPIKey": "str",
+    "DeepStackAIRetryDelay": "int",
+    "DeepStackAIURL": "str",
+    "DeepStackModelEndpoint": "str",
+    "DeepStackObjects": "str",
+    "DeepStackTimeout": "int",
+    "DefaultFont": "str",
+    "DefaultGPUDecoder": "str",
+    "DefaultGPUDevice": "str",
+    "DefaultGPUEncoder": "str",
+    "DefaultMJPEGSize": "str",
+    "DefaultManufacturer": "str",
+    "DefaultrecordOnAlert": "bool",
+    "DefaultrecordOnDetect": "bool",
+    "DisarmCode": "str",
+    "DisarmProfileID": "str",
+    "DoubleTake": {
+      "Password": "str",
+      "URL": "str"
+    },
+    "DriveFullEmailLastSent": "str",
+    "EnableUpdateCheck": "bool",
+    "EnableZeroConf": "bool",
+    "ExactColor": "bool",
+    "ExperimentalFeatures": "bool",
+    "FFMPEG_DIR": "str",
+    "FTPServers": [],
+    "FaceModelIdent": "str",
+    "FileAudioExtensions": "str",
+    "FileVideoExtensions": "str",
+    "Filters": "str",
+    "FirstRun": "bool",
+    "ForceH264": "bool",
+    "Gemini": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "URL": "str",
+      "Version": "str"
+    },
+    "HDUID": "str",
+    "HighPerfResize": "bool",
+    "IOTMode": "bool",
+    "IPCameraTimeout": "int",
+    "ImageTags": "str",
+    "InfoText": "str",
+    "JPEGQuality": "int",
+    "LDAP": {
+      "CommonName": "str",
+      "DomainComponents": "str",
+      "Enable": "bool",
+      "Group": [],
+      "IsActiveDirectory": "bool",
+      "Port": "int",
+      "ProtocolVersion": "int",
+      "ServerAddress": "str",
+      "ServicePassword": "str",
+      "ServiceUsername": "str",
+      "UseBasic": "bool",
+      "UseSSL": "bool"
+    },
+    "LMStudio": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "Temperature": "float",
+      "TopK": "int",
+      "TopP": "float",
+      "URL": "str"
+    },
+    "Language": "str",
+    "LastProfileID": "int",
+    "License": "str",
+    "LocalNotifications": "bool",
+    "LocalPassword": "str",
+    "LocalUsername": "str",
+    "Logging": {
+      "Enabled": "bool",
+      "LogFFMPEGLevel": "int",
+      "LogLevel": "int",
+      "LogWebRTCLevel": "int",
+      "MaxLogSize": "int",
+      "SignalR": "bool",
+      "SyslogAppName": "str",
+      "SyslogEnabled": "bool",
+      "SyslogFacility": "str",
+      "SyslogPort": "int",
+      "SyslogServer": "str"
+    },
+    "Logo": "str",
+    "MJPEGStreamInterval": "int",
+    "MQTT": {
+      "ALPNProtocol": "str",
+      "ClientID": "str",
+      "Enable": "bool",
+      "KeepAlive": "int",
+      "Password": "str",
+      "Port": "int",
+      "Protocol": "str",
+      "ProtocolVersion": "int",
+      "QoS": "int",
+      "Server": "str",
+      "Stats": "bool",
+      "Username": "str",
+      "WillDelay": "int"
+    },
+    "MachineName": "str",
+    "MailAlertBody": "str",
+    "MailAlertSubject": "str",
+    "MaintainAR": "bool",
+    "MaxAlerts": "int",
+    "MaxCPU": "int",
+    "MaxControlsPerColumn": "int",
+    "MaxFiles": "int",
+    "MaxMJPEGSize": "str",
+    "MaxPhotosPerDevice": "int",
+    "MaxPlans": "int",
+    "MaxSessions": "int",
+    "MaxStreamSize": "str",
+    "MaxViews": "int",
+    "MediaDirectories": [
+      {
+        "ArchiveDirectory": "str",
+        "ArchiveDirectoryNew": "str",
+        "ArchiveExpires": "int",
+        "ArchiveGrabsDirectory": "str",
+        "ArchiveInDatabase": "bool",
+        "ArchiveThumbnails": "bool",
+        "Default": "bool",
+        "DeleteToRecycleBin": "bool",
+        "EnableManagement": "bool",
+        "Entry": "str",
+        "ID": "int",
+        "LastReport": "str",
+        "MaxAge": "int",
+        "MaxSize": "int",
+        "Password": "str",
+        "RemoteComputerName": "str",
+        "UsedBytes": "int",
+        "Username": "str"
+      }
+    ],
+    "MinimumFramerate": "int",
+    "MjpegFPS": "int",
+    "NDIExtraIPs": "str",
+    "NDIGroups": "str",
+    "NDIShowLocal": "bool",
+    "NestConfig": "str",
+    "NotifyEndpoint": "str",
+    "NotifyOnDisconnect": "bool",
+    "OAUTH2": {
+      "AuthorizationEndpoint": "str",
+      "ClientID": "str",
+      "ClientSecret": "str",
+      "Enable": "bool",
+      "Group": [],
+      "GroupClaim": "str",
+      "Issuer": "str",
+      "ProviderName": "str",
+      "RedirectURI": "str",
+      "Scope": "str",
+      "TokenEndpoint": "str",
+      "UsernameClaim": "str"
+    },
+    "ONVIFDetectorLogging": "bool",
+    "ONVIFDetectors": "str",
+    "ONVIFDiscovery": "bool",
+    "Ollama": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "Temperature": "float",
+      "TopK": "int",
+      "TopP": "float",
+      "URL": "str"
+    },
+    "OpenAI": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "URL": "str"
+    },
+    "PTT": "bool",
+    "Permissions": {
+      "Cloud": "str"
+    },
+    "PlateRecognizerConfig": "str",
+    "PlateRecognizerNormalize": "bool",
+    "PlateRecognizerPlateList": "str",
+    "PlateRecognizerPlateReloadInterval": "int",
+    "PlateRecognizerPlateURL": "str",
+    "PlateRecognizerRegions": "str",
+    "PlateRecognizerToken": "str",
+    "PlayAll": "bool",
+    "Priority": "int",
+    "ProductName": "str",
+    "RTMP": {
+      "Audio": "bool",
+      "Framerate": "int",
+      "Gpu": "str",
+      "GpuIndex": "int",
+      "MaxDuration": "int",
+      "Quality": "int",
+      "Resolution": "str",
+      "StreamKey": "str",
+      "URL": "str",
+      "UseGpu": "bool"
+    },
+    "RTMPServers": [],
+    "RecordingTags": "str",
+    "RepairDatabase": "bool",
+    "ResizeFilePlayback": "bool",
+    "RunTimes": "int",
+    "SMSAlert": "str",
+    "SMTPEmbedImages": "bool",
+    "SMTPFromAddress": "str",
+    "SMTPFullSizeImages": "bool",
+    "SMTPOauthToken": "NoneType",
+    "SMTPPassword": "str",
+    "SMTPPort": "int",
+    "SMTPSSL": "bool",
+    "SMTPServer": "str",
+    "SMTPUsername": "str",
+    "SSLCert": "str",
+    "SSLOnly": "bool",
+    "SSLPassword": "str",
+    "SSLServerPort": "int",
+    "STUNServers": "str",
+    "ScannedNetwork": "bool",
+    "Sections": {
+      "adminAll": "bool",
+      "floorplans": "bool",
+      "live": "bool",
+      "photos": "bool",
+      "recordings": "bool",
+      "timeline": "bool",
+      "timemachine": "bool",
+      "vr": "bool"
+    },
+    "ServerPort": "int",
+    "ShowHelp": "bool",
+    "ShowLicensing": "bool",
+    "ShowLogo": "bool",
+    "ShowRemote": "bool",
+    "SignalRCommsLogging": "bool",
+    "SignalRConnectTimeout": "int",
+    "SignalRTransportType": "int",
+    "SimpleMode": "bool",
+    "SkipToContent": "bool",
+    "StorageCheckIntervalMinutes": "int",
+    "StorageNotifyEmail": "str",
+    "StorageNotifyEmailIntervalHours": "int",
+    "StorageNotifyEmailLastSent": "str",
+    "StorageNotifyEmailLimit": "int",
+    "StorageRunGC": "bool",
+    "StreamFPS": "int",
+    "TimeFormat": "str",
+    "TimeFormatSmall": "str",
+    "TimeMachineScrubbing": "bool",
+    "TurnOnly": "bool",
+    "TurnPublicIP": "str",
+    "TurnServerAddress": "str",
+    "TurnServerAddressCustom": "NoneType",
+    "TurnServerMaxPort": "int",
+    "TurnServerMinPort": "int",
+    "TurnServerPassword": "NoneType",
+    "TurnServerPort": "int",
+    "TurnServerState": "int",
+    "TurnServerUsername": "NoneType",
+    "UniqueID": "str",
+    "UseGPU": "bool",
+    "UseOpenCVTextRendering": "bool",
+    "UseSMTP": "bool",
+    "UserIdent": "str",
+    "Users": [],
+    "VLCDir": "str",
+    "VLLM": {
+      "APIKey": "str",
+      "MaxTokens": "int",
+      "Model": "str",
+      "Temperature": "float",
+      "TopK": "int",
+      "TopP": "float",
+      "URL": "str"
+    },
+    "Version": "int",
+    "VideoBackground": "str",
+    "Voice": "str",
+    "WANPort": "int",
+    "WaitForRemoteConnection": "bool",
+    "WebRTCLogger": "bool",
+    "WebRTCUseGPU": "bool"
+  },
+  "/home/bmess-ii/agentdvr/Media/XML/objects.json": {
+    "Layouts": "str",
+    "Plans": "str",
+    "UserFilters": "NoneType",
+    "UserSettings": {
+      "entries": [
+        {
+          "Filters": "str",
+          "KeyMap": "str",
+          "Plans": "str",
+          "Views": "str",
+          "userident": "str"
+        }
+      ]
+    },
+    "UserViews": "NoneType",
+    "Version": "int",
+    "Views": "str",
+    "actions": {
+      "entries": [
+        {
+          "actionEntries": [
+            {
+              "param1": "str",
+              "param2": "str",
+              "param3": "str",
+              "param4": "str",
+              "param5": "str",
+              "param6": "str",
+              "type": "str"
+            }
+          ],
+          "active": "bool",
+          "contains": "str",
+          "ident": "str",
+          "mode": "str",
+          "name": "str",
+          "norepeat": "bool",
+          "objectid": "int",
+          "objecttypeid": "int",
+          "onvifstate": "str",
+          "param1": "str",
+          "param2": "str",
+          "param3": "str",
+          "param4": "str",
+          "param5": "str",
+          "param6": "str",
+          "preset": "str",
+          "profile": "str",
+          "repeattimeout": "int",
+          "seconds": "int",
+          "sourceIdent": "str",
+          "tagrule": "str",
+          "tags": "str",
+          "type": "str",
+          "zonematch": "str"
+        }
+      ]
+    },
+    "alertGroups": {
+      "entries": []
+    },
+    "cameras": [
+      {
+        "alertGroupIndex": "int",
+        "alertevents": {
+          "entries": []
+        },
+        "alerts": {
+          "active": "bool",
+          "aidescribe": "bool",
+          "arguments": "str",
+          "executefile": "str",
+          "groupname": "str",
+          "minimuminterval": "int",
+          "mode": "str",
+          "playsound": "str",
+          "push": "bool",
+          "pushaudio": "bool",
+          "pushtemplate": "str",
+          "pushvideo": "bool",
+          "resetmode": "int",
+          "trigger": "str",
+          "zone": "str"
+        },
+        "description": "str",
+        "detector": {
+          "aicrop": "bool",
+          "aifilteronfailure": "bool",
+          "aiident": "str",
+          "aiinterval": "int",
+          "aimaskzonemap": "str",
+          "ainorepeat": "bool",
+          "aisnapshots": "bool",
+          "aisnapshotslabel": "bool",
+          "alertcondition": "int",
+          "alertcount": "int",
+          "alertonfailure": "bool",
+          "autooff": "int",
+          "backgroundSubtractor": "str",
+          "blur": "bool",
+          "calibrationdelay": "int",
+          "checkCorners": "int",
+          "color": "str",
+          "confidence": "int",
+          "count": "bool",
+          "distancex": "float",
+          "distancey": "float",
+          "enabled": "bool",
+          "findobject": "str",
+          "framesizeindex": "int",
+          "ftpsnapshots": "bool",
+          "gain": "float",
+          "grayscale": "bool",
+          "haarcascade": "str",
+          "heatmap": "bool",
+          "highlight": "bool",
+          "hikvisionChannel": "int",
+          "hikvisionPort": "int",
+          "hikvisionSSL": "bool",
+          "hikvisionSensitivity": "int",
+          "maxObjects": "int",
+          "maxPixelStability": "int",
+          "maxobjectheight": "int",
+          "maxobjectwidth": "int",
+          "maxsensitivity": "float",
+          "minPixelStability": "int",
+          "minobjectheight": "int",
+          "minobjectwidth": "int",
+          "minpersonconfidence": "int",
+          "minsensitivity": "float",
+          "mintime": "int",
+          "mintravel": "int",
+          "motiontimeout": "int",
+          "movementTimeout": "int",
+          "movementintervalnew": "float",
+          "nomovementintervalnew": "float",
+          "onvifMotionTimeout": "int",
+          "parallelProcess": "bool",
+          "processinterval": "int",
+          "recordmode": "int",
+          "recordonalert": "bool",
+          "recordondetect": "bool",
+          "reolinkChannel": "int",
+          "reolinkInterval": "int",
+          "reolinkMode": "int",
+          "reolinkSSL": "bool",
+          "speedmax": "int",
+          "speedmin": "int",
+          "speedunit": "str",
+          "threshold": "int",
+          "tracker": "str",
+          "trackingTimeout": "int",
+          "trackinterval": "int",
+          "tripRepeat": "bool",
+          "tripwires": "str",
+          "type": "str",
+          "useHistory": "bool",
+          "useai": "bool",
+          "usegpu": "bool",
+          "usesnapshoturi": "bool",
+          "wirealertmode": "int",
+          "wirecountmode": "int",
+          "zonemap": "str",
+          "zonemapid": "str",
+          "zonemaps": {
+            "entries": []
+          },
+          "zonematch": "str"
+        },
+        "dewarp": {
+          "applymain": "bool",
+          "enabled": "bool",
+          "focallength": "int",
+          "limit": "int",
+          "mode": "str",
+          "quadmodel": "str",
+          "scale": "int",
+          "virtualCameraConfig": "str",
+          "virtualCameraMode": "int"
+        },
+        "directory": "str",
+        "face": {
+          "aicrop": "bool",
+          "aiident": "str",
+          "aisnapshotslabel": "bool",
+          "alertonfailure": "bool",
+          "blur": "bool",
+          "checkCorners": "int",
+          "color": "str",
+          "confidence": "int",
+          "device": "str",
+          "enabled": "bool",
+          "ftpsnapshots": "bool",
+          "interval": "float",
+          "label": "bool",
+          "labelcolor": "str",
+          "linewidth": "int",
+          "minSnapshotInterval": "int",
+          "mode": "int",
+          "norepeatalert": "bool",
+          "norepeatphoto": "bool",
+          "overlay": "bool",
+          "processrate": "float",
+          "resizemode": "int",
+          "saveunknown": "bool",
+          "showconfidence": "bool",
+          "snapshots": "bool",
+          "usegpu": "bool",
+          "usesnapshoturi": "bool",
+          "zonematch": "str"
+        },
+        "flipmode": "int",
+        "flipx": "bool",
+        "flipy": "bool",
+        "ftp": {
+          "countermax": "int",
+          "enabled": "bool",
+          "filename": "str",
+          "ftpcounter": "int",
+          "ident": "str",
+          "identrecordings": "str",
+          "intervalnew": "float",
+          "invertcounter": "bool",
+          "localfilename": "str",
+          "minimumdelay": "float",
+          "mode": "int",
+          "quality": "int",
+          "savelocal": "bool",
+          "text": "str",
+          "usephotourl": "bool"
+        },
+        "gpu": {
+          "decoder": "str",
+          "encoder": "str",
+          "index": "int"
+        },
+        "gpuNew": {
+          "decodeDevice": "str",
+          "decodeDeviceIndex": "int",
+          "decoder": "str",
+          "encodeDevice": "str",
+          "encodeDeviceIndex": "int",
+          "encoder": "str",
+          "encoderMethod": "str",
+          "gpuDecoder": "str",
+          "gpuEncode": "bool",
+          "gpuEncoder": "str"
+        },
+        "height": "int",
+        "id": "int",
+        "locationIndex": "int",
+        "lpr": {
+          "aicrop": "bool",
+          "aiident": "str",
+          "aisnapshotslabel": "bool",
+          "alertonfailure": "bool",
+          "blur": "bool",
+          "checkCorners": "int",
+          "color": "str",
+          "confidence": "int",
+          "device": "str",
+          "enabled": "bool",
+          "ftpsnapshots": "bool",
+          "interval": "float",
+          "label": "bool",
+          "labelcolor": "str",
+          "linewidth": "int",
+          "minSnapshotInterval": "int",
+          "mmc": "bool",
+          "mode": "int",
+          "norepeatalert": "bool",
+          "norepeatphoto": "bool",
+          "normalize": "bool",
+          "overlay": "bool",
+          "platelist": "str",
+          "processrate": "float",
+          "reloadinterval": "int",
+          "resizemode": "int",
+          "showconfidence": "bool",
+          "snapshots": "bool",
+          "usegpu": "bool",
+          "usesnapshoturi": "bool",
+          "zonematch": "str"
+        },
+        "name": "str",
+        "newrecordingcount": "int",
+        "notes": "str",
+        "objectdetect": {
+          "aicrop": "bool",
+          "aiident": "str",
+          "aisnapshotslabel": "bool",
+          "alertonfailure": "bool",
+          "blur": "bool",
+          "checkCorners": "int",
+          "color": "str",
+          "confidence": "int",
+          "device": "str",
+          "enabled": "bool",
+          "findobject": "str",
+          "ftpsnapshots": "bool",
+          "ignorestatics": "bool",
+          "interval": "float",
+          "label": "bool",
+          "labelcolor": "str",
+          "linewidth": "int",
+          "minSnapshotInterval": "int",
+          "mode": "int",
+          "modelEndpoint": "str",
+          "modelident": "str",
+          "motionpassthrough": "bool",
+          "norepeatalert": "bool",
+          "norepeatphoto": "bool",
+          "objects": "str",
+          "overlay": "bool",
+          "processrate": "float",
+          "resizemode": "int",
+          "showconfidence": "bool",
+          "snapshots": "bool",
+          "statictolerance": "int",
+          "usegpu": "bool",
+          "usesnapshoturi": "bool",
+          "zonematch": "str"
+        },
+        "openai": {
+          "aisnapshotslabel": "bool",
+          "color": "str",
+          "describeprompt": "str",
+          "detailmode": "str",
+          "enabled": "bool",
+          "find": "str",
+          "ftpsnapshots": "bool",
+          "includeaudio": "bool",
+          "interval": "float",
+          "labelcolor": "str",
+          "minSnapshotInterval": "int",
+          "mode": "int",
+          "motionpassthrough": "bool",
+          "norepeatalert": "bool",
+          "norepeatphoto": "bool",
+          "overlay": "bool",
+          "prompt": "str",
+          "provider": "int",
+          "resizemode": "int",
+          "seconds": "int",
+          "snapshots": "bool",
+          "usesnapshoturi": "bool",
+          "usevideo": "bool"
+        },
+        "ptz": "int",
+        "ptzentryindex": "int",
+        "ptzpatrol": {
+          "active": "bool",
+          "entries": []
+        },
+        "ptzprovider": "int",
+        "ptzschedule": {
+          "active": "bool",
+          "entries": [],
+          "movementsuspend": "int",
+          "suspend": "bool"
+        },
+        "recorder": {
+          "adaptiveframeratedefault": "float",
+          "aidescribe": "bool",
+          "applyDigitalZoom": "bool",
+          "applyTransformsToPlayback": "bool",
+          "buffer": "int",
+          "exactColor": "bool",
+          "filename": "str",
+          "ftpcountermax": "int",
+          "ftpenabled": "bool",
+          "ftpfilename": "str",
+          "generatePTS": "bool",
+          "inactiverecord": "int",
+          "maxrecordtime": "int",
+          "minrecordtime": "int",
+          "profile": "int",
+          "quality": "int",
+          "recording": "bool",
+          "resize": "int",
+          "savethumbs": "bool",
+          "timelapse": "float",
+          "timelapseenabled": "bool",
+          "timelapsefilename": "str",
+          "timelapseframerate": "int",
+          "timelapseframes": "float",
+          "timelapsesave": "int",
+          "timelapseusephotourl": "bool",
+          "trigger": "str",
+          "triggeredduration": "int"
+        },
+        "resolution": "str",
+        "rotate90": "bool",
+        "rotateMode": "str",
+        "savelocal": {
+          "aiident": "str",
+          "applydigitalzoom": "bool",
+          "countermax": "int",
+          "enabled": "bool",
+          "filename": "str",
+          "ftp": "bool",
+          "ftppath": "str",
+          "intervalnew": "float",
+          "minimumdelay": "float",
+          "mode": "int",
+          "photourl": "str",
+          "quality": "int",
+          "text": "str"
+        },
+        "settings": {
+          "accessgroups": "str",
+          "active": "bool",
+          "analyseduration": "int",
+          "appendfake": "bool",
+          "audiodisplaymode": "int",
+          "audiomodel": "str",
+          "audiooverlaylocation": "int",
+          "audioshowback": "bool",
+          "audiosizex": "int",
+          "audiosizey": "int",
+          "audiostreamindex": "int",
+          "autoswitchtransport": "bool",
+          "borderTimeout": "int",
+          "cloudprovider": {
+            "countermax": "int",
+            "countermaximage": "int",
+            "images": "bool",
+            "path": "str",
+            "provider": "str",
+            "recordingfilename": "str",
+            "recordingimagefilename": "str",
+            "recordings": "bool",
+            "remoteFolder": "str"
+          },
+          "codec": "str",
+          "color": "str",
+          "cookies": "str",
+          "crossbarindex": "int",
+          "desktoparea": "str",
+          "desktopmouse": "bool",
+          "directoryIndex": "int",
+          "dummyheight": "int",
+          "dummywidth": "int",
+          "dvrchannel": "int",
+          "dvrmodel": "str",
+          "emailaddress": "str",
+          "emailondisconnect": "str",
+          "enablemask": "bool",
+          "enableoverlay": "bool",
+          "ffmpegbuffer": "bool",
+          "ffmpegfilter": "str",
+          "ffmpegoptions": "str",
+          "fillmode": "str",
+          "findbeststream": "bool",
+          "fontalign": "int",
+          "fontbold": "bool",
+          "fontfamily": "str",
+          "fontfamilyindex": "int",
+          "fontitalic": "bool",
+          "forcebasic": "bool",
+          "framerate": "int",
+          "geofenceevents": "bool",
+          "headers": "str",
+          "http_tunneling": "bool",
+          "iconindex": "int",
+          "ignoreaudio": "bool",
+          "image": "str",
+          "imagereloadinterval": "int",
+          "login": "str",
+          "loopfile": "bool",
+          "low_delay": "bool",
+          "mainstream": "str",
+          "mainstreamoverride": "str",
+          "maskimage": "str",
+          "maskzonemap": "str",
+          "maxbitrate": "float",
+          "maxbitrateraw": "float",
+          "maxdelay": "float",
+          "maxframerate": "int",
+          "maxframeraterecord": "int",
+          "messaging": "bool",
+          "micpair": "int",
+          "mqttpush": "bool",
+          "namevaluesettings": "str",
+          "ndilevel": "int",
+          "nestident": "str",
+          "notifyondisconnect": "bool",
+          "onvif": {
+            "angular": "bool",
+            "digitalzoom": "bool",
+            "forcereload": "bool",
+            "httpport": "int",
+            "panspeed": "int",
+            "presetlimit": "int",
+            "presetmap": "str",
+            "rtspport": "int",
+            "tiltspeed": "int",
+            "timeout": "int",
+            "usesnapshot": "bool",
+            "zoomspeed": "int"
+          },
+          "onvifident": "str",
+          "order": "int",
+          "overlayimage": "str",
+          "p2pid": "str",
+          "p2pident": "str",
+          "p2pkey": "str",
+          "p2pmodel": "str",
+          "p2pport": "int",
+          "p2pstreamhd": "bool",
+          "password": "str",
+          "pelco": {
+            "address": "int",
+            "baudrate": "int",
+            "comport": "str",
+            "databit": "int",
+            "maxspeed": "int",
+            "minspeed": "int",
+            "parity": "str",
+            "stopbit": "str",
+            "supportspresets": "bool"
+          },
+          "pip": {
+            "config": "str",
+            "enabled": "bool",
+            "opacity": "int"
+          },
+          "playspeed": "int",
+          "plugin": "str",
+          "pluginconfig": "str",
+          "pluginenabled": "bool",
+          "prefer_tcp": "bool",
+          "previewDurationSeconds": "int",
+          "probesize": "int",
+          "procAmpConfig": "str",
+          "ptzautohome": "bool",
+          "ptzautohomecommand": "str",
+          "ptzautohomedelay": "int",
+          "ptzautotrack": "bool",
+          "ptzautotrackmode": "int",
+          "ptzautotrackreverse": "bool",
+          "ptzchannel": "str",
+          "ptzdigitalzoom": "bool",
+          "ptzflipmode": "int",
+          "ptzflipx": "bool",
+          "ptzflipy": "bool",
+          "ptzmaxtrackdelay": "int",
+          "ptzoscaddress": "str",
+          "ptzoscchannel": "int",
+          "ptzoscmodel": "str",
+          "ptzoscport": "int",
+          "ptzpassword": "str",
+          "ptzport": "int",
+          "ptzrotate90": "bool",
+          "ptzspin": "int",
+          "ptzurlbase": "str",
+          "ptzusername": "str",
+          "ptzviscaaddress": "str",
+          "ptzviscaport": "int",
+          "ptzzoomoutdelay": "int",
+          "ptzzoomoutdelaydigital": "int",
+          "reconnectinterval": "int",
+          "reconnectstrategy": "int",
+          "reordersize": "int",
+          "resize": "bool",
+          "resizeheight": "int",
+          "resizewidth": "int",
+          "rtbufsizekb": "int",
+          "rtmpident": "str",
+          "rtspmode": "int",
+          "rtspmodenew": "str",
+          "scalemode": "int",
+          "schedule": "bool",
+          "smsnumber": "str",
+          "sourceindex": "int",
+          "storagemanagement": {
+            "archive": "bool",
+            "enabled": "bool",
+            "maxage": "int",
+            "maxsize": "int"
+          },
+          "substream": "str",
+          "substreamoverride": "str",
+          "suppressnoise": "bool",
+          "tagsnv": "str",
+          "talkgain": "int",
+          "threadcount": "int",
+          "timeout": "int",
+          "timestampbackcolor": "str",
+          "timestampfontsize": "int",
+          "timestampfontsizeauto": "bool",
+          "timestampforecolor": "str",
+          "timestampformatter": "str",
+          "timestamplocation": "int",
+          "timestampoffset": "float",
+          "timestampopacity": "int",
+          "timestampoutlinecolor": "str",
+          "timestampoutlinesize": "int",
+          "timestampshowback": "bool",
+          "tokenconfig": {
+            "tokenpath": "str",
+            "tokenport": "int",
+            "tokenpost": "str"
+          },
+          "urlreloadinterval": "int",
+          "usedbytes": "int",
+          "usehdmode": "int",
+          "usehdstreamwhenmax": "bool",
+          "usehttp10": "bool",
+          "useinternaldecoder": "bool",
+          "useragent": "str",
+          "videosourcestring": "str",
+          "videostreamindex": "int",
+          "vlcoptions": "str",
+          "youtube": {
+            "category": "str",
+            "public": "bool",
+            "tags": "str"
+          },
+          "zFactor": "float",
+          "zPoint": "str"
+        },
+        "spin": "int",
+        "tagging": {
+          "alerttags": "str",
+          "enabled": "bool",
+          "minscore": "float",
+          "tagrecordings": "bool",
+          "tagsnapshots": "bool"
+        },
+        "tasks": {
+          "entries": []
+        },
+        "width": "int",
+        "x": "int",
+        "y": "int"
+      }
+    ],
+    "locations": {
+      "entries": []
+    },
+    "microphones": [
+      {
+        "alertGroupIndex": "int",
+        "alertevents": {
+          "entries": []
+        },
+        "alerts": {
+          "active": "bool",
+          "arguments": "str",
+          "executefile": "str",
+          "groupname": "str",
+          "minimuminterval": "int",
+          "mode": "str",
+          "push": "bool",
+          "pushtemplate": "str",
+          "resetmode": "int",
+          "trigger": "str"
+        },
+        "deleted": "bool",
+        "description": "str",
+        "detector": {
+          "enabled": "bool",
+          "gain": "float",
+          "maxsensitivity": "float",
+          "minsensitivity": "float",
+          "motiontimeout": "int",
+          "nosoundinterval": "int",
+          "recordmode": "int",
+          "recordonalert": "bool",
+          "recordondetect": "bool",
+          "sensitivity": "int",
+          "soundinterval": "int"
+        },
+        "directory": "str",
+        "height": "int",
+        "id": "int",
+        "listen": {
+          "confidence": "int",
+          "device": "str",
+          "enabled": "bool",
+          "findobject": "str",
+          "mode": "int",
+          "overlay": "bool",
+          "usegpu": "bool"
+        },
+        "locationIndex": "int",
+        "name": "str",
+        "newrecordingcount": "int",
+        "notes": "str",
+        "recorder": {
+          "buffer": "int",
+          "filename": "str",
+          "format": "str",
+          "ftpcountermax": "int",
+          "ftpenabled": "bool",
+          "ftpfilename": "str",
+          "ftpidentrecordings": "str",
+          "inactiverecord": "int",
+          "maxrecordtime": "int",
+          "minrecordtime": "int",
+          "recording": "bool",
+          "trigger": "str",
+          "triggeredduration": "int"
+        },
+        "schedule": "NoneType",
+        "settings": {
+          "accessgroups": "str",
+          "active": "bool",
+          "analyzeduration": "int",
+          "audiobackcolor": "str",
+          "audioforecolor": "str",
+          "audiolimitcolor": "str",
+          "audiostreamindex": "int",
+          "bits": "int",
+          "channels": "int",
+          "cloudprovider": {
+            "countermax": "int",
+            "path": "str",
+            "provider": "str",
+            "recordingfilename": "str",
+            "recordings": "bool",
+            "remoteFolder": "str"
+          },
+          "color": "str",
+          "decoder": "str",
+          "decompress": "bool",
+          "deletewav": "bool",
+          "deviceout": "str",
+          "directoryIndex": "int",
+          "displaymode": "int",
+          "emailaddress": "str",
+          "emailondisconnect": "str",
+          "ffmpegoptions": "str",
+          "findbeststream": "bool",
+          "gain": "float",
+          "geofenceevents": "bool",
+          "http_tunneling": "bool",
+          "iconindex": "int",
+          "loopfile": "bool",
+          "low_delay": "bool",
+          "messaging": "bool",
+          "mqttpush": "bool",
+          "namevaluesettings": "str",
+          "ndilevel": "int",
+          "needsupdate": "bool",
+          "notifyondisconnect": "bool",
+          "order": "int",
+          "password": "str",
+          "playspeed": "int",
+          "plugin": "str",
+          "pluginconfig": "str",
+          "pluginenabled": "bool",
+          "prefer_tcp": "bool",
+          "reconnectinterval": "int",
+          "reconnectstrategy": "int",
+          "rtspmodenew": "str",
+          "samples": "int",
+          "schedule": "bool",
+          "smsnumber": "str",
+          "sourceindex": "int",
+          "sourcename": "str",
+          "storagemanagement": {
+            "archive": "bool",
+            "enabled": "bool",
+            "maxage": "int",
+            "maxsize": "int"
+          },
+          "timeout": "int",
+          "usedbytes": "int",
+          "username": "str",
+          "vlcoptions": "str",
+          "volume": "int"
+        },
+        "surfaceID": "int",
+        "tasks": {
+          "entries": []
+        },
+        "width": "int",
+        "x": "int",
+        "y": "int"
+      }
+    ],
+    "profiles": {
+      "entries": [
+        {
+          "entry": [],
+          "name": "str"
+        }
+      ]
+    },
+    "schedule": {
+      "entries": []
+    }
+  },
+  "/home/bmess-ii/clawd/cam-proxy-config.json": {
+    "1": "str",
+    "2": "str",
+    "3": "str",
+    "4": "str"
+  }
+}
